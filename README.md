@@ -18,6 +18,14 @@ trabalho com Git/GitHub
 
 O Arquivo com os demais detalhes esta disponivel no AVA.
 
-Equipe:
+# Equipe:
 Luis Henrique Lima Santos, matricula 2527800  https://github.com/lhlimasan 
 Matheus de Oliveira Marques, matricula 2529350  https://github.com/dev-matheusmarks
+
+# Descrição Variáveis de Ambiente
+API_URL=https://git.com/lhlimasan --> link da API a ser usada no sistema
+PORT=2800 --> porta de acesso
+DEBUG=true --> informa se é para fazer debug ou não
+USER=admin --> usuario 
+TOKEN=03458265AH44J --> chave deacesso da API
+
